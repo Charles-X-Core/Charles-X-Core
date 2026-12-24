@@ -48,7 +48,7 @@
     <rect x="0" y="0" width="170" height="60" rx="10" fill="#0a0a0f" stroke="#1a1a2e" stroke-width="1"/>
     <text x="85" y="22" font-family="monospace" font-size="10" fill="#888888" text-anchor="middle">STARS</text>
     <text x="85" y="48" font-family="monospace" font-size="28" fill="#FFA500" text-anchor="middle" font-weight="bold" filter="url(#sglow)">
-      2<animate attributeName="fill" values="#FFA500;#FF4444;#FFA500" dur="3s" repeatCount="indefinite"/>
+      3<animate attributeName="fill" values="#FFA500;#FF4444;#FFA500" dur="3s" repeatCount="indefinite"/>
     </text>
   </g>
   <g transform="translate(400, 75)">
@@ -97,7 +97,7 @@
     <circle cx="380" cy="20" r="8" fill="#FFA500" opacity="0.6">
       <animate attributeName="r" values="8;10;8" dur="3s" repeatCount="indefinite"/>
     </circle>
-    <text x="400" y="24" font-family="monospace" font-size="11" fill="#888888">2 stars earned</text>
+    <text x="400" y="24" font-family="monospace" font-size="11" fill="#888888">3 stars earned</text>
   </g>
   
   <!-- Corner accents -->

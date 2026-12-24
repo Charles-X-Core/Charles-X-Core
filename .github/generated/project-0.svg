@@ -87,7 +87,7 @@
       <animate attributeName="stroke" values="#FFA500;#FF4444;#FFA500" dur="2s" begin="0s" repeatCount="indefinite"/>
     </g>
   </g>
-  <text x="284" y="100" font-family="monospace" font-size="12" fill="#ffffff">1</text>
+  <text x="284" y="100" font-family="monospace" font-size="12" fill="#ffffff">2</text>
 
   <!-- Fork icon (Lucide) -->
   <g transform="translate(320, 90)" stroke="#FF6B35" fill="none" stroke-width="1.5">

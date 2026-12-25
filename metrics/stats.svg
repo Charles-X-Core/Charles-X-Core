@@ -63,7 +63,7 @@
     <rect x="0" y="0" width="170" height="60" rx="10" fill="#0a0a0f" stroke="#1a1a2e" stroke-width="1"/>
     <text x="85" y="22" font-family="monospace" font-size="10" fill="#888888" text-anchor="middle">FOLLOWERS</text>
     <text x="85" y="48" font-family="monospace" font-size="28" fill="#FF6B35" text-anchor="middle" font-weight="bold" filter="url(#sglow)">
-      0
+      1
     </text>
   </g>
   <g transform="translate(215, 150)">
